@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "cubicguard",
+  "version": "${version}",
+  "name": "CubicGuard",
+  "description": "MC ${mc} 服务器反作弊 Mod：进服密码认证（PBKDF2-SHA256，未认证冻结）、反定位/反Xray（3格窗口+视线判定）、300格数据包过滤、位置请求检测+IP阶梯封禁、同UUID拦截、爆炸范围校验、速度/鞘翅监测、黑屋局信誉机制、128格指令区域校验、申诉解封流程、受限模式、观察列表、18类全面作弊检测、触及限制（超距禁止干涉）、作弊包拦截（异常包/作弊包/特殊指令包→IP永久封禁）、全服投票解封（4/5同意，4级OP或控制台发起）。",
+  "authors": ["siweiyiyi"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "server": ["com.cubicguard.CubicGuardServer"]
+  },
+  "mixins": [
+    "cubicguard.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "fabric-api": "*",
+    "minecraft": "${mc}",
+    "java": ">=${java}"
+  }
+}
